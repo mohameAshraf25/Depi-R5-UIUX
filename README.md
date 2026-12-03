@@ -1,2 +1,2 @@
-# Depi-R5-UIUX
-Graduation Project
+# SAKANY (share your room) 
+UIUX Case study for DEPI Gradaution Project.
