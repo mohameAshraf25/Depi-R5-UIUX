@@ -62,7 +62,7 @@ Project period: **10 November 2026 to 3 December 2026**
 | Salma Reda Abdel-Wahab | UX Designer | User flows, sitemaps, wireframes |
 | Nadia Mustafa Abdel-Ghany | UI Designer | Owner app screens (publish flow, home, messages) |
 | Hagar Rady Khalil | Design System and Prototype Lead | Design system, components, prototype connections in Figma |
-| Mohamed Ashraf | UI designer UX designer |Project Coordinator and Documentation, ompetitor analysis, work plan, README, presentation, final delivery|
+| Mohamed Ashraf | UIUX Designer | Project Coordinator and Documentation, Competitor analysis, work plan, README, presentation, final delivery |
 
 ## KPIs
 
